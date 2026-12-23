@@ -89,3 +89,7 @@ sont récupérés automatiquement et enregistrés dans les variables d'environne
 `mvn test` utilise H2 en mémoire (profil test, mode de compatibilité MySQL).
 L'application lancée normalement utilise exclusivement MySQL. Les tests MockMvc
 couvrent les relations, CRUD, pagination, la validation et les erreurs de persistance.
+<img width="641" height="317" alt="image" src="https://github.com/user-attachments/assets/98c6f543-c2d1-4e92-b813-4fe61f053f6c" />
+<img width="639" height="110" alt="image" src="https://github.com/user-attachments/assets/659755da-f807-4878-8733-f2d000e61c42" />
+
+
